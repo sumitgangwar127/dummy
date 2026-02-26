@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 export default function About() {
   const navigate = useNavigate();
 
-  // 👇 Prefetch only inside About
+  // Prefetch
   const preloadHome = () => {
     import("./Home");
   };
